@@ -4,5 +4,5 @@ this is my map
 
 <iframe scr="passaicwebmap.html" height = "1000" width = "1000" ></iframe>
 
-[as its own page here](passaicwebmap.html).
+the iframe is not working, but you actually can view this [as its own page here](passaicwebmap.html).
 
